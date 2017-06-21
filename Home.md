@@ -1,16 +1,12 @@
 Welcome to the freeCodeCamp-Code wiki!
 # HTML5 and CSS
 
-已完成
+（已完成）[Lesson:Say Hello to HTML Elements](https://github.com/FreeCodeCampChina/freeCodeCamp-Code/wiki/HTML-&-CSS#say-hello-to-html-elements)
 
-[Lesson:Say Hello to HTML Elements](https://github.com/FreeCodeCampChina/freeCodeCamp-Code/wiki/HTML-&-CSS#say-hello-to-html-elements)
-
-[Lesson: Headline with the h2 Element]（https://github.com/FreeCodeCampChina/freeCodeCamp-Code/wiki/HTML-&-CSS#%E6%A0%87%E9%A2%98%E4%B8%8E-h2%E5%85%83%E7%B4%A0
+（已完成）[Lesson: Headline with the h2 Element]（https://github.com/FreeCodeCampChina/freeCodeCamp-Code/wiki/HTML-&-CSS#%E6%A0%87%E9%A2%98%E4%B8%8E-h2%E5%85%83%E7%B4%A0
 ）
 
-[Lesson: Inform with the Paragraph Element]（https://github.com/FreeCodeCampChina/freeCodeCamp-Code/wiki/HTML-&-CSS#inform-with-the-paragraph-element-%E9%80%9A%E7%9F%A5%E6%AE%B5%E8%90%BD%E5%85%83%E7%B4%A0）
-
-待完成
+（已完成）[Lesson: Inform with the Paragraph Element]（https://github.com/FreeCodeCampChina/freeCodeCamp-Code/wiki/HTML-&-CSS#inform-with-the-paragraph-element-%E9%80%9A%E7%9F%A5%E6%AE%B5%E8%90%BD%E5%85%83%E7%B4%A0）
 
 Lesson: Uncomment HTML
 
