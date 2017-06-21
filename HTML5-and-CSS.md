@@ -1,4 +1,4 @@
-# 用HTML元素问好！
+# Lesson 1: Say Hello to HTML Elements
 欢迎来到FreeCodeCamp的第一个编码挑战！
 
 整个课程的设计围绕两个原则：所见即所得、循序渐进。
@@ -19,7 +19,7 @@ h1就是一个HTML元素，h1是header1的简写，意思是一级标题。
 
 开始标记和结束标记的唯一区别就是结束标记多了一个`/`。
 
-#  标题与 h2元素
+# Lesson 2: Headline with the h2 Element
 
 您可以使用h1，h2，h3，h4，h5，h6创建不同级别的标题元素，这将导致不同的大小。
 
@@ -27,7 +27,7 @@ h1就是一个HTML元素，h1是header1的简写，意思是一级标题。
 
     <h2>CatPhotoApp</h2>
 
-# Inform with the Paragraph Element 通知段落元素
+# Lesson 3: Inform with the Paragraph Element
 
 `p`元素是网站上正常大小的段落文本的首选元素。P是“段落”的缩写。
 
