@@ -138,3 +138,66 @@ Lesson: Use RGB to Color Elements Blue
 Lesson: Use RGB to Mix Colors
 
 Lesson: Use RGB to Color Elements Gray
+
+# Responsive Design with Bootstrap
+Lesson: Use Responsive Design with Bootstrap Fluid Containers
+
+Lesson: Make Images Mobile Responsive
+
+Lesson: Center Text with Bootstrap
+
+Lesson: Create a Bootstrap Button
+
+Lesson: Create a Block Element Bootstrap Button
+
+Lesson: Taste the Bootstrap Button Color Rainbow
+
+Lesson: Call out Optional Actions with Button Info
+
+Lesson: Warn your Users of a Dangerous Action
+
+Lesson: Use the Bootstrap Grid to Put Elements Side By Side
+
+Lesson: Ditch Custom CSS for Bootstrap
+
+Lesson: Use Spans for Inline Elements
+
+Lesson: Create a Custom Heading
+
+Lesson: Add Font Awesome Icons to our Buttons
+
+Lesson: Add Font Awesome Icons to all of our Buttons
+
+Lesson: Responsively Style Radio Buttons
+
+Lesson: Responsively Style Checkboxes
+
+Lesson: Style Text Inputs as Form Controls
+
+Lesson: Line up Form Elements Responsively with Bootstrap
+
+Lesson: Create a Bootstrap Headline
+
+Lesson: House our page within a Bootstrap Container Fluid Div
+
+Lesson: Create a Bootstrap Row
+
+Lesson: Split your Bootstrap Row
+
+Lesson: Create Bootstrap Wells
+
+Lesson: Add Elements within your Bootstrap Wells
+
+Lesson: Apply the Default Bootstrap Button Style
+
+Lesson: Create a Class to Target with jQuery Selectors
+
+Lesson: Add ID Attributes to Bootstrap Elements
+
+Lesson: Label Bootstrap Wells
+
+Lesson: Give Each Element a Unique ID
+
+Lesson: Label Bootstrap Buttons
+
+Lesson: Use Comments to Clarify Code
